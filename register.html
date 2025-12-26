@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Event Registration</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="symposium.html">Symposium</a>
+    <a href="culturals.html">Culturals</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Register for Events</h2>
+  <form id="registrationForm">
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="event">Select Event:</label><br>
+    <select id="event" name="event" required>
+      <option value="">--Choose an Event--</option>
+      <option value="Symposium">Symposium</option>
+      <option value="Culturals">Culturals</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <p id="successMessage" style="color:green; display:none;">Registration Successful!</p>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

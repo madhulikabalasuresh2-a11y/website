@@ -1,0 +1,57 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: #4b79a1;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation Links */
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+  background: rgba(255,255,255,0.8);
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+}
